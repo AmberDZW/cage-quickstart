@@ -1,0 +1,21 @@
+test_account_status_independent_of_scheduling (test_quickstart.SetupTests.test_account_status_independent_of_scheduling) ... ok
+test_api_requires_tty (test_quickstart.SetupTests.test_api_requires_tty) ... ok
+test_checksum (test_quickstart.SetupTests.test_checksum) ... ok
+test_cloud_unconfigured_is_paused_before_first_selection (test_quickstart.SetupTests.test_cloud_unconfigured_is_paused_before_first_selection) ... ok
+test_connection_pinned_and_secrets_only_on_stdin (test_quickstart.SetupTests.test_connection_pinned_and_secrets_only_on_stdin) ... ok
+test_desktop_local_and_wrong_runtime_refused (test_quickstart.SetupTests.test_desktop_local_and_wrong_runtime_refused) ... ok
+test_do_not_replace_selected_route (test_quickstart.SetupTests.test_do_not_replace_selected_route) ... ok
+test_dont_touch_existing_pause_or_running_job (test_quickstart.SetupTests.test_dont_touch_existing_pause_or_running_job) ... ok
+test_error_redaction_and_no_retry (test_quickstart.SetupTests.test_error_redaction_and_no_retry) ... ok
+test_existing_stopped_and_paused_route_is_preserved (test_quickstart.SetupTests.test_existing_stopped_and_paused_route_is_preserved) ... ok
+test_initial_configuration_and_second_run (test_quickstart.SetupTests.test_initial_configuration_and_second_run) ... ok
+test_new_install_has_no_account (test_quickstart.SetupTests.test_new_install_has_no_account) ... ok
+test_no_auto_selection (test_quickstart.SetupTests.test_no_auto_selection) ... ok
+test_no_routing_details_in_network_error (test_quickstart.SetupTests.test_no_routing_details_in_network_error) ... ok
+test_status_must_be_live_and_complete (test_quickstart.SetupTests.test_status_must_be_live_and_complete) ... ok
+test_unrelated_profile_refused (test_quickstart.SetupTests.test_unrelated_profile_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.010s
+
+OK
